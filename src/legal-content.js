@@ -2,11 +2,11 @@ const UPDATED = '5 de novembro de 2026';
 
 export const privacidade = {
   title: 'Política de Privacidade',
-  intro: 'Explicamos que dados pessoais a Tanofeed trata, porquê, durante quanto tempo e que direitos tem.',
+  intro: 'Explicamos que dados pessoais a Tanofeed (Elvarionis Unipessoal Lda) trata, porquê, durante quanto tempo e que direitos tem.',
   updated: UPDATED,
   body: `
     <h2>1. Quem é o responsável</h2>
-    <p>A Tanofeed, agência de influencer marketing sedeada em Portugal, é a responsável pelo tratamento dos dados descritos nesta política. Para qualquer questão sobre privacidade, escreva-nos para <a href="mailto:rayhan@tanofeed.com">rayhan@tanofeed.com</a>.</p>
+    <p>O responsável pelo tratamento dos dados descritos nesta política é a Elvarionis Unipessoal Lda (NIF 519612817), sociedade sedeada em Portugal que explora a agência de influencer marketing Tanofeed. Para qualquer questão sobre privacidade, escreva-nos para <a href="mailto:rayhan@tanofeed.com">rayhan@tanofeed.com</a>.</p>
 
     <h2>2. Que dados tratamos e porquê</h2>
     <h3>Contactos que nos envia</h3>
