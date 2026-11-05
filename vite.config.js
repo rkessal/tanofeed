@@ -32,6 +32,8 @@ export default defineConfig({
         servicos: resolve(root, 'servicos.html'),
         marcas: resolve(root, 'marcas.html'),
         contacto: resolve(root, 'contacto.html'),
+        privacidade: resolve(root, 'privacidade.html'),
+        cookies: resolve(root, 'cookies.html'),
       },
     },
   },

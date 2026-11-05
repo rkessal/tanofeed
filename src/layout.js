@@ -1,3 +1,6 @@
+import './consent.css';
+import { initConsent } from './consent.js';
+
 const NAV_LINKS = [
   { href: '/', label: 'Início' },
   { href: '/sobre', label: 'Sobre Nós' },
@@ -71,6 +74,14 @@ export function renderFooter() {
               <li><a href="/contacto">Falar com a equipa</a></li>
             </ul>
           </div>
+          <div class="site-footer__col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="/privacidade">Política de Privacidade</a></li>
+              <li><a href="/cookies">Política de Cookies</a></li>
+              <li><button type="button" class="footer-link-btn" data-cookie-settings>Preferências de cookies</button></li>
+            </ul>
+          </div>
         </div>
         <div class="site-footer__bottom">
           <span>&copy; ${year} Tanofeed, Todos os direitos reservados</span>
@@ -82,6 +93,7 @@ export function renderFooter() {
 }
 
 export function mountChrome() {
+  initConsent();
   const glow = document.querySelector('.glow');
   if (glow) {
     window.addEventListener('pointermove', (e) => {
