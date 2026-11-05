@@ -35,6 +35,8 @@ function saveChoice(analytics) {
 }
 
 let gtmLoaded = false;
+let analyticsGranted = false;
+export const hasAnalyticsConsent = () => analyticsGranted;
 function loadGtm() {
   if (gtmLoaded) return;
   gtmLoaded = true;
@@ -46,6 +48,7 @@ function loadGtm() {
 }
 
 function apply(analytics) {
+  analyticsGranted = analytics;
   gtag('consent', 'update', { analytics_storage: analytics ? 'granted' : 'denied' });
   if (analytics) loadGtm();
 }

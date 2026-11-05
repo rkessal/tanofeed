@@ -1,5 +1,6 @@
 import './consent.css';
 import { initConsent } from './consent.js';
+import { initTracking } from './tracking.js';
 
 const NAV_LINKS = [
   { href: '/', label: 'Início' },
@@ -94,6 +95,7 @@ export function renderFooter() {
 
 export function mountChrome() {
   initConsent();
+  initTracking();
   const glow = document.querySelector('.glow');
   if (glow) {
     window.addEventListener('pointermove', (e) => {
