@@ -6,14 +6,14 @@ const SERVICES = [
   {
     num: '01',
     title: 'Agente Pessoal',
-    desc: 'Cada criador tem um agente dedicado, não um gestor de conta partilhado, alguém que acompanha a carreira de perto, do posicionamento às oportunidades certas.',
+    desc: 'Cada criador tem um agente dedicado, não um gerente de conta compartilhado: alguém que acompanha a carreira de perto, do posicionamento às oportunidades certas.',
     img: '/servico-agente-pessoal.webp',
     alt: 'Ilustração de linha contínua de um aperto de mãos',
   },
   {
     num: '02',
     title: 'Estratégia de Campanhas',
-    desc: 'Desenhamos campanhas de influência a partir dos objetivos reais da marca, não de um briefing genérico copiado de outra indústria.',
+    desc: 'Desenhamos campanhas de influência a partir dos objetivos reais da marca, não de um briefing genérico copiado de outro setor.',
     img: '/servico-estrategia-campanhas.webp',
     alt: 'Ilustração de linha contínua de uma bússola',
   },
@@ -22,7 +22,7 @@ const SERVICES = [
     title: 'Matchmaking Marca-Criador',
     desc: 'Selecionamos os criadores certos para cada campanha com base em audiência, tom e credibilidade, não apenas em número de seguidores.',
     img: '/servico-matchmaking.webp',
-    alt: 'Ilustração de linha contínua de duas linhas curvas a convergirem',
+    alt: 'Ilustração de linha contínua de duas linhas curvas convergindo',
   },
   {
     num: '04',
@@ -34,14 +34,14 @@ const SERVICES = [
   {
     num: '05',
     title: 'Negociação & Contratos',
-    desc: 'Tratamos da parte comercial entre marcas e criadores: condições claras, prazos definidos e sem surpresas para nenhuma das partes.',
+    desc: 'Cuidamos da parte comercial entre marcas e criadores: condições claras, prazos definidos e sem surpresas para nenhuma das partes.',
     img: '/servico-negociacao-contratos.webp',
-    alt: 'Ilustração de linha contínua de uma caneta a assinar um documento',
+    alt: 'Ilustração de linha contínua de uma caneta assinando um documento',
   },
   {
     num: '06',
     title: 'Relatórios & Performance',
-    desc: 'Acompanhamos cada campanha até ao fim, com relatórios que servem para decidir a próxima parceria, não só para arquivar.',
+    desc: 'Acompanhamos cada campanha até o fim, com relatórios que servem para decidir a próxima parceria, não só para arquivar.',
     img: '/servico-relatorios-performance.webp',
     alt: 'Ilustração de linha contínua de um gráfico de barras ascendente',
   },
@@ -76,8 +76,8 @@ document.querySelector('#app').innerHTML = `
     </div>
 
     <section class="cta-strip wrap">
-      <h2>Não sabe bem por onde começar?</h2>
-      <a class="btn btn--solid" href="/contacto"><span>Fala Connosco</span><span class="cta-arrow">→</span></a>
+      <h2>Não sabe por onde começar?</h2>
+      <a class="btn btn--solid" href="/contacto"><span>Fale Conosco</span><span class="cta-arrow">→</span></a>
     </section>
   </main>
 

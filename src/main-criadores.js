@@ -13,7 +13,7 @@ const CATEGORIES = [
   {
     id: 'beleza',
     name: 'Beleza',
-    desc: 'Skincare, maquilhagem e rotinas de beleza com credibilidade junto da audiência.',
+    desc: 'Skincare, maquiagem e rotinas de beleza com credibilidade junto à audiência.',
     img: '/criador-beleza.webp',
     alt: 'Ilustração de linha contínua de um batom',
   },
@@ -51,9 +51,9 @@ document.querySelector('#app').innerHTML = `
       <span class="eyebrow">Criadores</span>
       <h1>As áreas que procuramos representar.</h1>
       <p>
-        Estamos a construir a rede de criadores da Tanofeed com cuidado. Por isso, em vez de perfis, mostramos as
-        áreas onde já estamos a selecionar talento. Cada criador que entra fica com um agente pessoal, não um número
-        numa lista. Se é criador de conteúdo, veja onde se encaixa e candidate-se.
+        Estamos construindo a rede de criadores da Tanofeed com cuidado. Por isso, em vez de perfis, mostramos as
+        áreas onde já estamos selecionando talentos. Cada criador que entra fica com um agente pessoal, não um número
+        numa lista. Se você é criador de conteúdo, veja onde se encaixa e candidate-se.
       </p>
     </section>
 
@@ -76,11 +76,11 @@ document.querySelector('#app').innerHTML = `
 
     <section class="pg-cta wrap">
       <div>
-        <h2>És criador de conteúdo?</h2>
-        <p>Queremos conhecer o teu trabalho, mesmo que a tua área não esteja na lista acima. Vais falar com o teu futuro agente, não com um formulário genérico.</p>
+        <h2>Você é criador de conteúdo?</h2>
+        <p>Queremos conhecer o seu trabalho, mesmo que a sua área não esteja na lista acima. Você vai falar com o seu futuro agente, não com um formulário genérico.</p>
       </div>
       <a class="btn btn--solid" href="mailto:rayhan@tanofeed.com?subject=Candidatura%20de%20Criador">
-        <span>Candidatar-me</span><span class="cta-arrow">→</span>
+        <span>Quero me candidatar</span><span class="cta-arrow">→</span>
       </a>
     </section>
   </main>

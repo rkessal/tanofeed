@@ -13,7 +13,7 @@ document.querySelector('#app').innerHTML = `
       <span class="eyebrow hero__eyebrow">Agência de Influencer Marketing</span>
       <h1>Menos ruído.<br />Mais influência.</h1>
       <div class="hero__foot">
-        <p>A Tanofeed liga marcas a criadores de conteúdo em Portugal, com estratégia, não apenas com alcance.</p>
+        <p>A Tanofeed conecta marcas a criadores de conteúdo com estratégia, não apenas com alcance.</p>
         <span class="hero__scroll">Scroll ↓</span>
       </div>
     </section>
@@ -23,8 +23,8 @@ document.querySelector('#app').innerHTML = `
         <span class="eyebrow">O que fazemos</span>
         <p>
           Somos uma agência <strong>exclusivamente</strong> de influencer marketing: não fazemos SEO, não fazemos branding
-          corporativo, não fazemos gestão de ads genérica. Gerimos criadores, desenhamos campanhas de influência e ligamos
-          marcas às pessoas certas para as representar.
+          corporativo, não fazemos gestão de ads genérica. Gerenciamos criadores, criamos campanhas de influência e conectamos
+          marcas às pessoas certas para representá-las.
         </p>
       </div>
     </section>
@@ -33,14 +33,14 @@ document.querySelector('#app').innerHTML = `
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Serviços</span>
-          <h2>Focados, do início ao fim de campanha.</h2>
+          <h2>Foco do início ao fim da campanha.</h2>
         </div>
         <div class="svc-teaser">
           <div class="svc-card">
             <span>01</span>
             <div>
               <h3>Agente Pessoal</h3>
-              <p>Um agente dedicado que acompanha a tua carreira de perto, não um departamento.</p>
+              <p>Um agente dedicado que acompanha a sua carreira de perto, não um departamento.</p>
             </div>
           </div>
           <div class="svc-card">
@@ -66,7 +66,7 @@ document.querySelector('#app').innerHTML = `
 
     <section class="split wrap">
       <div class="split-row">
-        <div class="ph ph--4-5"><img src="/para-marcas.webp" alt="Ilustração de linha contínua de uma mão a esboçar um plano de campanha" loading="lazy" /></div>
+        <div class="ph ph--4-5"><img src="/para-marcas.webp" alt="Ilustração de linha contínua de uma mão esboçando um plano de campanha" loading="lazy" /></div>
         <div class="split-row__body">
           <span class="eyebrow">Para marcas</span>
           <h3>Campanhas de influência com direção estratégica.</h3>
@@ -78,15 +78,15 @@ document.querySelector('#app').innerHTML = `
         <div class="split-row__body">
           <span class="eyebrow">Para criadores</span>
           <h3>Um agente pessoal. Não uma agência.</h3>
-          <p>Não vais ser um perfil numa lista gerida por várias pessoas. Tens um agente que te acompanha em cada decisão: negociações, contratos, oportunidades, como alguém do teu lado, não um departamento.</p>
-          <a class="btn" href="/criadores"><span>Candidatar-me</span><span class="cta-arrow">→</span></a>
+          <p>Você não vai ser um perfil numa lista gerenciada por várias pessoas. Você tem um agente que te acompanha em cada decisão: negociações, contratos, oportunidades, como alguém do seu lado, não um departamento.</p>
+          <a class="btn" href="/criadores"><span>Quero me candidatar</span><span class="cta-arrow">→</span></a>
         </div>
-        <div class="ph ph--4-5"><img src="/para-criadores.webp" alt="Ilustração de linha contínua de uma mão a segurar um telemóvel" loading="lazy" /></div>
+        <div class="ph ph--4-5"><img src="/para-criadores.webp" alt="Ilustração de linha contínua de uma mão segurando um celular" loading="lazy" /></div>
       </div>
     </section>
 
     <section class="brand-strip wrap">
-      <span class="eyebrow">Marcas com quem trabalhámos</span>
+      <span class="eyebrow">Marcas com quem trabalhamos</span>
       <ul class="brand-strip__list">
         <li>KFC</li>
         <li>M&amp;M&rsquo;s</li>
@@ -97,6 +97,10 @@ document.querySelector('#app').innerHTML = `
         <li>Rimmel London</li>
         <li>L&rsquo;Oréal Paris</li>
         <li>Superdry</li>
+        <li>ABOUT YOU</li>
+        <li>Huda Beauty</li>
+        <li>Doritos</li>
+        <li>Shark</li>
       </ul>
       <a class="link-arrow" href="/marcas">Ver todas <span class="link-arrow__glyph">→</span></a>
     </section>

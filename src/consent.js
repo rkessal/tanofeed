@@ -88,7 +88,7 @@ function openBanner() {
   el.innerHTML = `
     <div class="cookie-banner__text">
       <h2>Cookies</h2>
-      <p>Usamos cookies de análise (Google Analytics) para perceber como o site é usado e melhorá-lo. Só os ativamos se aceitar. <a href="/cookies">Saber mais</a></p>
+      <p>Usamos cookies de análise (Google Analytics) para entender como o site é usado e melhorá-lo. Só os ativamos se você aceitar. <a href="/cookies">Saiba mais</a></p>
     </div>
     <div class="cookie-banner__actions">
       <button type="button" class="cookie-btn" data-consent="reject">Recusar</button>

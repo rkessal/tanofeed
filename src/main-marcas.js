@@ -12,6 +12,10 @@ const BRANDS = [
   'Rimmel London',
   'L&rsquo;Oréal Paris',
   'Superdry',
+  'ABOUT YOU',
+  'Huda Beauty',
+  'Doritos',
+  'Shark',
 ];
 
 document.querySelector('#app').innerHTML = `
@@ -23,8 +27,8 @@ document.querySelector('#app').innerHTML = `
   <main class="main">
     <section class="cat-hero wrap">
       <span class="eyebrow">Marcas</span>
-      <h1>Marcas com quem já trabalhámos.</h1>
-      <p>Campanhas de influencer marketing para marcas de beleza, moda, grande consumo e retalho, em Portugal e além.</p>
+      <h1>Marcas com quem já trabalhamos.</h1>
+      <p>Campanhas de influencer marketing para marcas de beleza, moda, bens de consumo e varejo.</p>
     </section>
 
     <div class="cat-grid wrap">
@@ -39,7 +43,7 @@ document.querySelector('#app').innerHTML = `
     </div>
 
     <section class="cta-strip wrap">
-      <h2>A sua marca podia estar nesta lista.</h2>
+      <h2>A sua marca poderia estar nesta lista.</h2>
       <a class="btn btn--solid" href="/contacto"><span>Falar sobre uma campanha</span><span class="cta-arrow">→</span></a>
     </section>
   </main>

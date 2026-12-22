@@ -29,20 +29,20 @@ export function renderNav(current) {
       <nav aria-label="Principal">
         <ul class="site-nav__links">${navLinksHtml(current)}</ul>
       </nav>
-      <a class="site-nav__cta" href="/contacto">Fala Connosco</a>
+      <a class="site-nav__cta" href="/contacto">Fale Conosco</a>
       <button class="site-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
         <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
           <path d="M0 1H16M0 6H16M0 11H16" stroke="currentColor" stroke-width="1.4"/>
         </svg>
       </button>
     </header>
-    <nav class="site-nav__mobile" id="nav-mobile" aria-label="Móvel">
+    <nav class="site-nav__mobile" id="nav-mobile" aria-label="Menu mobile">
       <button class="site-nav__mobile-close" id="nav-close" aria-label="Fechar menu">
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M1 1L15 15M15 1L1 15" stroke="currentColor" stroke-width="1.4"/>
         </svg>
       </button>
-      ${navLinksHtml(current, [...NAV_LINKS, { href: '/contacto', label: 'Contacto' }])}
+      ${navLinksHtml(current, [...NAV_LINKS, { href: '/contacto', label: 'Contato' }])}
     </nav>
   `;
 }
@@ -56,7 +56,7 @@ export function renderFooter() {
         <div class="site-footer__top">
           <div class="site-footer__brand">
             <h3>Agência de influencer marketing. Agente pessoal de cada criador.</h3>
-            <p>Sedeada em Portugal, a Tanofeed liga marcas a criadores de conteúdo e acompanha cada criador de perto, não como mais um nome numa lista.</p>
+            <p>A Tanofeed conecta marcas a criadores de conteúdo e acompanha cada criador de perto, não como mais um nome numa lista.</p>
           </div>
           <nav class="site-footer__col" aria-label="Rodapé">
             <h4>Navegação</h4>
@@ -65,14 +65,14 @@ export function renderFooter() {
               <li><a href="/criadores">Criadores</a></li>
               <li><a href="/servicos">Serviços</a></li>
               <li><a href="/marcas">Marcas</a></li>
-              <li><a href="/contacto">Contacto</a></li>
+              <li><a href="/contacto">Contato</a></li>
             </ul>
           </nav>
           <div class="site-footer__col">
-            <h4>Contacto</h4>
+            <h4>Contato</h4>
             <ul>
               <li><a href="mailto:rayhan@tanofeed.com">rayhan@tanofeed.com</a></li>
-              <li><a href="/contacto">Falar com a equipa</a></li>
+              <li><a href="/contacto">Falar com a equipe</a></li>
             </ul>
           </div>
           <div class="site-footer__col">
