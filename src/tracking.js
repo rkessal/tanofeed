@@ -15,6 +15,20 @@ function leadType(href) {
   return 'general';
 }
 
+// Who a button is aimed at, from its label. Used where there is no email subject.
+function ctaAudience(text) {
+  const t = text.toLowerCase();
+  if (t.includes('campanha')) return 'brand';
+  if (t.includes('candidatar')) return 'creator';
+  return 'general';
+}
+
+function linkLocation(el) {
+  if (el.closest('.site-nav, .site-nav__mobile')) return 'header';
+  if (el.closest('.site-footer')) return 'footer';
+  return 'body';
+}
+
 export function initTracking() {
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a');
@@ -23,23 +37,39 @@ export function initTracking() {
 
     // Email links = the real conversion (the site has no form).
     if (href.startsWith('mailto:')) {
-      track('generate_lead', { method: 'email', lead_type: leadType(href) });
+      track('generate_lead', { method: 'email', lead_type: leadType(href), link_location: linkLocation(a) });
       return;
     }
 
     // Creator category cards on /criadores
     if (a.classList.contains('pg-card')) {
-      track('creator_category_click', { category: a.dataset.category });
+      track('creator_category_click', { category: a.dataset.category, lead_type: 'creator' });
       return;
     }
 
-    // Buttons and header CTA that lead to the contact page
-    if (a.classList.contains('btn') || a.classList.contains('site-nav__cta')) {
+    // Buttons, and every other link to the contact page (menu, footer, header CTA)
+    if (a.classList.contains('btn') || href === '/contacto') {
+      const text = a.textContent.replace(/[→\s]+$/, '').trim();
       track('cta_click', {
-        cta_text: a.textContent.replace(/[→\s]+$/, '').trim(),
+        cta_text: text,
         cta_destination: href,
+        lead_type: ctaAudience(text),
+        link_location: linkLocation(a),
       });
     }
+  });
+
+  // Visitors who copy the address instead of clicking it (common on desktop webmail).
+  // The address itself is never sent. Counted once per page.
+  let copied = false;
+  document.addEventListener('copy', () => {
+    if (copied) return;
+    const sel = document.getSelection();
+    if (!sel || !sel.toString().includes('@tanofeed.com')) return;
+    copied = true;
+    const node = sel.anchorNode;
+    const el = node?.nodeType === Node.ELEMENT_NODE ? node : node?.parentElement;
+    track('email_copy', { method: 'copy', link_location: el ? linkLocation(el) : 'body' });
   });
 
   // Creator category filter
