@@ -1,10 +1,11 @@
-// Custom GA4 events, sent through the GTM dataLayer.
+// Custom GA4 events, sent straight to the Google tag with gtag().
+// A plain dataLayer.push({ event }) would need a GA4 event tag in GTM to reach GA4.
 // Nothing is pushed unless the visitor accepted analytics cookies.
-import { hasAnalyticsConsent } from './consent.js';
+import { gtag, hasAnalyticsConsent } from './consent.js';
 
 export function track(event, params = {}) {
   if (!hasAnalyticsConsent()) return;
-  window.dataLayer.push({ event, page_path: location.pathname, ...params });
+  gtag('event', event, { page_path: location.pathname, ...params });
 }
 
 function leadType(href) {

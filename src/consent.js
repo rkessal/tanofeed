@@ -7,7 +7,7 @@ const KEY = 'tf-consent-v1';
 const MAX_AGE_MS = 1000 * 60 * 60 * 24 * 180;
 
 window.dataLayer = window.dataLayer || [];
-function gtag() {
+export function gtag() {
   window.dataLayer.push(arguments);
 }
 
